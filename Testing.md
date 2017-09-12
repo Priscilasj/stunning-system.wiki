@@ -13,6 +13,7 @@ Java HotSpot(TM) 64-Bit Server VM (build 25.144-b01, mixed mode)
 To the next step. If Java is not installed, abort this testing!
 
 Go to:
+
 https://github.com/Priscilasj/stunning-system/releases
 
 and download the latest release.
