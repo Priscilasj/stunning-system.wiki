@@ -22,4 +22,4 @@ Run
 
 java -cp sum-0.0.1-SNAPSHOT.jar s2b.tst.sum.App
 
-Input test cases
+Input
