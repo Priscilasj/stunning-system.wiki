@@ -18,8 +18,15 @@ https://github.com/Priscilasj/stunning-system/releases
 
 and download the latest release.
 
-Run
+# Run
 
     java -cp sum-0.0.<RELEASE NUMBER>-SNAPSHOT.jar s2b.tst.sum.App
 
-Input
+# Test Cases
+
+## Test Cases
+
+| Action | Expected |
+| ---------- | ---------- |
+Type '0'  in field A | |
+Type '0' in field B | |
