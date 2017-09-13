@@ -2,7 +2,7 @@
 
 Open Windows PowerShell and type:
 
-    >java -version
+    java -version
 
 If the messege is similar to this one:
 
